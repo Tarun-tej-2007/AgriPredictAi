@@ -1,0 +1,17 @@
+soil_type,rainfall,temperature,yield
+Loamy,50,24,3.8
+Loamy,70,27,4.2
+Loamy,90,26,4.4
+Clay,55,25,3.2
+Clay,75,28,3.6
+Clay,95,27,3.9
+Sandy,40,30,2.6
+Sandy,60,31,2.9
+Sandy,80,29,3.1
+Silty,52,23,3.5
+Silty,72,25,3.9
+Silty,92,26,4.1
+Peaty,68,22,4.0
+Peaty,88,24,4.3
+Chalky,45,21,3.0
+Chalky,65,23,3.3
